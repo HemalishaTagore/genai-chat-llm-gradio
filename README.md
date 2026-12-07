@@ -100,3 +100,6 @@ gr.close_all()
 
 ### RESULT:
 Thus, a "Chat with LLM" application was successfully developed and deployed using the Gradio Blocks framework, enabling interactive conversation with an LLM while maintaining chat history and providing advanced options such as temperature control and streaming responses.
+
+### OUTPUT:
+<img width="552" height="504" alt="image" src="https://github.com/user-attachments/assets/e4b75952-5dee-4f57-90c9-7b6cb1b6df8e" />
